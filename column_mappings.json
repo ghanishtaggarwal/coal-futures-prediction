@@ -1,0 +1,12 @@
+{
+  "import_receipts": {
+    "column": 3,
+    "description": "Monthly coal import receipts",
+    "sample_value": 6866.5
+  },
+  "capacity": {
+    "column": 2,
+    "description": "Installed capacity",
+    "sample_value": 112841
+  }
+}
